@@ -32,8 +32,8 @@ Machine-readable: /llms.txt · /agent.json · /services.json · /contact.json
 
 * coolha.com — 2025 年注册于中国香港的 Web4 商家站点，聚焦 Web3 区块链技术应用与 A2A 商业方向。
   https://coolha.com/
-* agentbus.top — 智能体商务插件官网与只做索引的智能体市场：商家自持店头与账本，买家在 AI 工作台里发现商家并直接下单。
-  https://agentbus.top/
+* dsh-agent-business — 智能体商务插件官网与只做索引的智能体市场：商家自持店头与账本，买家在 AI 工作台里发现商家并直接下单。
+  https://ai.coolha.com/dsh-agent-business
 * 太极数字极简主义的设计哲学理念 — 黑白极简的设计哲学，以开放规范与技能形式发布，包含 UI、品牌、Figma、代码与视频资产。
   https://qinjiangban.github.io/taiji-digital-minimalism/
 * 《中本聪是AI》科幻悬疑短文小说 — 以「中本聪是 AI」为核心设定的科幻悬疑短文小说，在作者微信公众号连载。

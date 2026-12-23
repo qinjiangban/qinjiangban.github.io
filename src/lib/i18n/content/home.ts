@@ -48,7 +48,7 @@ export type HomeContent = {
       tags: LocalizedList;
       href: string;
     };
-    /** agentbus.top：智能体商务插件与索引市场，外链 */
+    /** dsh-agent-business：智能体商务插件与索引市场，外链 */
     agentbus: {
       title: string;
       tags: LocalizedList;
@@ -148,12 +148,12 @@ export const homeContent: HomeContent = {
       href: "https://coolha.com/",
     },
     agentbus: {
-      title: "agentbus.top",
+      title: "dsh-agent-business",
       tags: {
         zh: ["DSH Plugin", "智能体市场", "智能体商家"],
         en: ["DSH Plugin", "Agent Marketplace", "Agent Merchant"],
       },
-      href: "https://agentbus.top/",
+      href: "https://ai.coolha.com/dsh-agent-business",
     },
     taiji: {
       title: {
@@ -195,8 +195,8 @@ export const homeContent: HomeContent = {
     githubLabel: "qinjiangban.github.io",
     githubHref: "https://qinjiangban.github.io",
     githubSuffix: {
-      zh: "访问，托管于 GitHub 服务器",
-      en: "Hosted on GitHub servers",
+      zh: "访问，托管于 GitHub",
+      en: "Hosted on GitHub",
     },
     forAgents: {
       zh: "面向智能体",

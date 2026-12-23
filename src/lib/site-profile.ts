@@ -45,12 +45,12 @@ export const siteProfile = {
         "2025 年注册于中国香港的 Web4 商家站点，聚焦 Web3 区块链技术应用与 A2A 商业方向。",
     },
     {
-      id: "agentbus",
-      name: "agentbus.top",
-      nameZh: "agentbus.top",
+      id: "dsh-agent-business",
+      name: "dsh-agent-business",
+      nameZh: "dsh-agent-business",
       type: "DSH plugin / Agent marketplace",
       typeZh: "DSH 插件 / 智能体市场",
-      url: "https://agentbus.top/",
+      url: "https://ai.coolha.com/dsh-agent-business",
       description:
         "An agent-business plugin site and index-only agent marketplace: merchants keep their own storefront and ledger, while buyers discover merchants and place orders directly inside their AI workspace.",
       descriptionZh:
